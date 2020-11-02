@@ -2,5 +2,5 @@
 
 - ### [MVP List](MVP-List)
 - ### [Technologies](Technologies)
-- ### [Project Wireframes](Wireframes)
+- ### [Project Wireframes](Project-Wireframes)
 - ### [Timeline](Timeline)
