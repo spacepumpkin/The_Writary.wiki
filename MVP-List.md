@@ -27,6 +27,11 @@
 - In addition to the Minimalist (initial) theme, there may also be a Natural theme and a Noir theme that come with a Typewriter mode.
 - If Typewriter mode is on, the page will shift right to left while the input cursor is fixed at the center.
 
+### Special Prompts
+- In addition to usual practice prompts, there may also be the following special prompts:
+  - "Start a Story" prompts that guide users to build their world, characters, and story arc
+  - "Write a Letter" prompts that guide users to write thoughtful letters
+
 ### Backend and DB storage through Firebase
 - Users can create accounts, store their writings, and keep track of their score history
 
